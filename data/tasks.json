@@ -1,0 +1,7 @@
+[
+  { "title": "Prepare sprint planning notes", "priority": 5, "estimatedMs": 2200 },
+  { "title": "Clean temporary cache", "priority": 2, "estimatedMs": 1400 },
+  { "title": "Generate KPI dashboard export", "priority": 4, "estimatedMs": 2800 },
+  { "title": "Validate quarterly invoices", "priority": 5, "estimatedMs": 2000 },
+  { "title": "Archive audit logs", "priority": 3, "estimatedMs": 1700 }
+]
